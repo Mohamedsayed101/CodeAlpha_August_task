@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <title>Age Calculator App</title>
+  </head>
+  <body>
+    <h1>Age Calculator</h1>
+
+    <div class="calc-box">
+      <form action="">
+        <div class="input-part">
+          <label for="day">Day:</label>
+          <input type="number" id="day" min="1" max="31" required />
+        </div>
+
+        <div class="input-part">
+          <label for="month">Month:</label>
+          <input type="number" id="month" min="1" max="12" required />
+        </div>
+
+        <div class="input-part">
+          <label for="year">Year:</label>
+          <input type="number" id="year" min="1900" required />
+          <script>
+            const yearInput = document.getElementById("year");
+            const currentYear = new Date().getFullYear();
+            yearInput.max = currentYear;
+          </script>
+        </div>
+
+        <button type="submit">Calculate Age</button>
+      </form>
+    </div>
+
+    <div class="result">
+      <span>Your age:</span>
+      <div class="age"></div>
+    </div>
+
+    <script src="./JS/script.js"></script>
+  </body>
+</html>

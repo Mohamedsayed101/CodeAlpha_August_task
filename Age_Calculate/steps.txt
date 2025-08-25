@@ -1,0 +1,74 @@
+Age Calculator Project – Concept Overview
+
+Objective:
+Create a web-based tool that calculates a person’s age in years, months, and days based on their date of birth.
+
+Features
+
+User Input:
+
+Users provide their date of birth (day, month, year).
+
+Age Calculation:
+
+The application calculates the exact age in:
+
+Years
+
+Months
+
+Days
+
+Validation:
+
+Ensure that the date entered is valid (e.g., no future dates, proper day/month ranges).
+
+Output:
+
+Display the result clearly on the screen in a readable format.
+
+Tech Stack
+
+HTML: Create the input form for day, month, and year.
+
+CSS: Style the form and result display for better user experience.
+
+JavaScript:
+
+Read user input from the form.
+
+Use the Date object to calculate differences between current date and birth date.
+
+Handle month and day calculations to show precise age.
+
+Display the result dynamically on the page.
+
+Key Concepts to Learn
+
+DOM Manipulation:
+
+Reading values from input fields.
+
+Updating text content to show results.
+
+JavaScript Date & Time:
+
+Creating and comparing date objects.
+
+Calculating differences in years, months, and days.
+
+Input Validation:
+
+Checking if the user input is valid.
+
+Handling edge cases (e.g., future dates, invalid days or months).
+
+Workflow
+
+User enters their birth date.
+
+Application validates the input.
+
+JavaScript calculates the exact age.
+
+Age is displayed dynamically in years, months, and days.

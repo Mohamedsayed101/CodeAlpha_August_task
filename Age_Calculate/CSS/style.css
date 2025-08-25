@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input {
+    border: 0;
+    outline: 0;
+    padding: 10px 5px;
+    width: 100px;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(31, 86, 236);
+    margin: 20px;
+}
+
+.calc-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calc-box form {
+    background-color: beige;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 4px;
+    box-shadow: 0 0 0 3px #fff;
+    width: 400px;
+}
+
+.calc-box form .input-part {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+button {
+    outline: 0;
+    border: 0;
+    padding: 10px 20px;
+    background-color: rgb(31, 86, 236);
+    color: #fff;
+    width: fit-content;
+    align-self: center;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(32, 32, 131);
+}
+
+.result {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 20px auto;
+    background-color: rgb(254, 7, 7);
+    width: 500px;
+    padding: 20px;
+    color: rgb(252, 254, 255);
+}
+
+.result .age {
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.427);
+}
+
+/* This part that show and appear inner&&outer-spin-button number input*/
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+input.show-spinner::-webkit-inner-spin-button,
+input.show-spinner::-webkit-outer-spin-button {
+    -webkit-appearance: inner-spin-button;
+    height: 100%;
+}
+
+input.show-spinner {
+    -moz-appearance: auto;
+}
